@@ -1,0 +1,79 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f2f5;
+    padding: 20px;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.main-layout {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap; /* Para que sea responsive en celulares */
+}
+
+.form-section {
+    flex: 2;
+    min-width: 300px;
+}
+
+.input-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.card {
+    padding: 15px;
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+}
+
+label { display: block; font-weight: bold; margin-top: 10px; }
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #1a252f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.referencias-guate {
+    flex: 1;
+    min-width: 250px;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.referencias-guate h3 { color: #f1c40f; margin-top: 0; }
+
+.referencias-guate li { margin-bottom: 12px; font-size: 0.9rem; }
+
+.results-area {
+    margin-top: 20px;
+    padding: 15px;
+    background: #e8f4fd;
+    border-left: 5px solid #3498db;
+}
